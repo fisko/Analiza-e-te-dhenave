@@ -1,0 +1,33 @@
+﻿LendaID,Lenda,Fakulteti,Semestri,ECTS,LlojiLendes
+L01,Programim 1,Fakulteti i Shkencave të Informatikës,1,5,Obligative
+L02,Programim 2,Fakulteti i Shkencave të Informatikës,1,6,Obligative
+L03,Bazat e të Dhënave,Fakulteti i Shkencave të Informatikës,2,8,Obligative
+L04,Rrjeta Kompjuterike,Fakulteti i Shkencave të Informatikës,2,8,Zgjedhore
+L05,Algoritme dhe Struktura,Fakulteti i Shkencave të Informatikës,3,5,Obligative
+L06,Sisteme Operative,Fakulteti i Shkencave të Informatikës,3,6,Obligative
+L07,Inxhinieri Softuerike,Fakulteti i Shkencave të Informatikës,4,8,Obligative
+L08,Inteligjenca Artificiale,Fakulteti i Shkencave të Informatikës,4,8,Zgjedhore
+L09,Mikroekonomi,Fakulteti i Ekonomisë,1,8,Obligative
+L10,Makroekonomi,Fakulteti i Ekonomisë,1,7,Obligative
+L11,Kontabilitet 1,Fakulteti i Ekonomisë,2,8,Obligative
+L12,Statistikë për Biznes,Fakulteti i Ekonomisë,2,8,Zgjedhore
+L13,Matematikë Financiare,Fakulteti i Ekonomisë,3,7,Obligative
+L14,Bazat e Marketingut,Fakulteti i Ekonomisë,3,8,Obligative
+L15,Menaxhim Operacional,Fakulteti i Ekonomisë,4,7,Obligative
+L16,E Drejta Tregtare,Fakulteti i Ekonomisë,4,6,Zgjedhore
+L17,Hyrje në Psikologji,Fakulteti i Shkencave Shoqërore,1,5,Obligative
+L18,Metodologji Kërkimore,Fakulteti i Shkencave Shoqërore,1,8,Obligative
+L19,Statistikë Sociale,Fakulteti i Shkencave Shoqërore,2,5,Obligative
+L20,Sociologji e Përgjithshme,Fakulteti i Shkencave Shoqërore,2,5,Zgjedhore
+L21,Psikologji Sociale,Fakulteti i Shkencave Shoqërore,3,6,Obligative
+L22,Etikë dhe Shoqëri,Fakulteti i Shkencave Shoqërore,3,5,Obligative
+L23,Komunikim Masiv,Fakulteti i Shkencave Shoqërore,4,7,Obligative
+L24,Antropologji Kulturore,Fakulteti i Shkencave Shoqërore,4,5,Zgjedhore
+L25,Gramatikë Angleze 1,Fakulteti i Gjuhëve,1,7,Obligative
+L26,Fonetikë,Fakulteti i Gjuhëve,1,6,Obligative
+L27,Letërsi Botërore,Fakulteti i Gjuhëve,2,6,Obligative
+L28,Përkthim 1,Fakulteti i Gjuhëve,2,7,Zgjedhore
+L29,Sintaksë,Fakulteti i Gjuhëve,3,6,Obligative
+L30,Leksikologji,Fakulteti i Gjuhëve,3,6,Obligative
+L31,Gjuhësi e Aplikuar,Fakulteti i Gjuhëve,4,6,Obligative
+L32,Komunikim Ndërkulturor,Fakulteti i Gjuhëve,4,7,Zgjedhore
